@@ -1,0 +1,24 @@
+# Kompilerad binär
+http_server
+
+# Object-filer (om du får några)
+*.o
+
+# Användardata (submissions från POST-requests)
+submissions.txt
+
+# MacOS
+.DS_Store
+
+# Linux/Unix
+*.swp
+*.swo
+*~
+
+# Editor backups
+*.bak
+.vscode/
+.idea/
+
+# Core dumps
+core
